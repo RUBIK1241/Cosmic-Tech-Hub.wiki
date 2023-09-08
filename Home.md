@@ -1,2 +1,2 @@
-Welcome to the VOYAGERS.COM wiki!
-https://rubik1241.github.io/VOYAGERS.COM-ALPHA1/ is our website please visit it.
+Welcome to the Voyagerspro wiki!
+Voyagerspro is our company name.
